@@ -154,7 +154,7 @@ La plataforma permite que administradores, usuarios registrados y visitantes int
 # 📂 Estructura del proyecto
 
 ```bash
-Rental-Car-Management-System/
+Plataforma-de-GestionVehiculos/
 │
 ├── admin/                  # Panel administrativo
 ├── assets/                 # Recursos frontend
@@ -192,7 +192,7 @@ Rental-Car-Management-System/
 ## 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/isairey/Rental-Car-Management-System.git
+git clone https://github.com/isairey/Plataforma-de-GestionVehiculos.git
 ```
 
 ---
